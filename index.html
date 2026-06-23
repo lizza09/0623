@@ -1,1 +1,37 @@
-hi
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>網頁版 俄羅斯方塊</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>網頁版 俄羅斯方塊</h1>
+  <div class="container">
+    <canvas id="game" width="300" height="600"></canvas>
+    <div class="sidebar">
+      <div class="panel">
+        <h2>下一個</h2>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div class="panel">
+        <h2>分數</h2>
+        <div id="score">0</div>
+      </div>
+      <div class="panel">
+        <button id="start">開始 / 重新開始</button>
+      </div>
+      <div class="panel controls">
+        <h3>操作</h3>
+        <p>← →：左右移動</p>
+        <p>↑：旋轉</p>
+        <p>↓：加速下落</p>
+        <p>Space：直接落下</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
